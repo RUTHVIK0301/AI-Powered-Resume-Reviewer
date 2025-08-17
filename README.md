@@ -1,36 +1,90 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 📄 AI-Powered Resume Reviewer 🚀
+A full-stack web application that allows users to upload resumes and instantly receive **AI-powered feedback**.  
+Built with **Next.js (React), Supabase, and Gemini API**, this project helps job seekers improve resumes for **clarity, grammar, skills alignment, and industry relevance**.  
 
-## Getting Started
+---
 
-First, run the development server:
+## ✨ Features  
+🔑 **User Authentication** – Secure registration and login with Supabase Auth  
+📂 **Resume Upload** – Upload PDF/DOCX securely with Supabase Storage  
+🤖 **AI-Powered Resume Analysis** – Gemini API checks:  
+- Structure & formatting  
+- Skills & keyword alignment  
+- Grammar & readability  
+- Industry-specific improvements  
+📊 **Interactive Dashboard** – Displays feedback with highlighted areas to improve  
+📥 **Downloadable PDF Report** – Export AI feedback as a report  
 
+---
+
+## 🛠️ Tech Stack  
+- **Frontend**: Next.js (React) + Tailwind CSS  
+- **Backend**: Supabase (Auth + Storage)  
+- **AI Integration**: Gemini API (NLP resume analysis)  
+- **Deployment**: Vercel (Frontend) + Supabase Cloud  
+
+---
+
+## ⚙️ Setup and Installation  
+
+### 1. Clone the repository  
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone https://github.com/your-username/resume-reviewer.git
+cd resume-reviewer
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 2. Install dependencies  
+```bash
+npm install
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### 3. Configure environment variables  
+Create a `.env.local` file in the root folder:  
+```env
+NEXT_PUBLIC_SUPABASE_URL=your_supabase_url
+NEXT_PUBLIC_SUPABASE_ANON_KEY=your_supabase_anon_key
+GEMINI_API_KEY=your_gemini_api_key
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### 4. Run the development server  
+```bash
+npm run dev
+```
+The app will be available at 👉 **http://localhost:3000**
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+## 📂 Project Structure  
+```
+resume-reviewer/
+│── frontend/              # Next.js frontend
+│   ├── components/        # UI components
+│   ├── pages/             # Application pages
+│   └── styles/            # Tailwind CSS styles
+│
+│── backend/               # Supabase functions / API setup
+│
+│── public/                # Static assets
+│── README.md              # Documentation
+│── package.json           # Dependencies
+└── .env.local             # Environment variables
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🌐 Future Frontend Integration  
+Although this project already has a frontend, future improvements can include:  
 
-## Deploy on Vercel
+- 🖥️ **Enhanced UI/UX** with animations and drag-drop file upload  
+- 📱 **Mobile App Integration** with React Native or Flutter  
+- 🔗 **Third-Party Integrations** for LinkedIn or job boards  
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🤝 Contributing  
+Contributions are welcome! Feel free to open issues or submit PRs for fixes, improvements, or new features.  
+
+---
+
+## 👨‍💻 Author  
+**RUTHVIK CHILUKA**  
